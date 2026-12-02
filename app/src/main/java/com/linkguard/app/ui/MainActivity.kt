@@ -103,15 +103,15 @@ class MainActivity : ComponentActivity() {
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
             Text("LinkGuard", style = MaterialTheme.typography.headlineMedium, fontWeight = FontWeight.Bold)
-            Text("בודק כל קישור שנפתח מאפליקציה אחרת לפני שהוא מגיע לדפדפן.")
+            Text("זה לא דפדפן. LinkGuard רק בודק כל קישור שנפתח מאפליקציה אחרת, ומעביר קישורים בטוחים לדפדפן הרגיל שלך.")
 
             // 1. Default browser
             val isDefault = remember(t) { isDefaultBrowser() }
             StatusCard(
                 ok = isDefault,
-                title = if (isDefault) "LinkGuard מוגדר כדפדפן ברירת המחדל" else "LinkGuard עדיין לא דפדפן ברירת המחדל",
-                body = if (isDefault) "קישורים מאפליקציות אחרות ייבדקו אוטומטית." else "בלי זה, קישורים לא עוברים דרך LinkGuard.",
-            ) { if (!isDefault) Button(onClick = { requestDefaultBrowser() }) { Text("הגדר כדפדפן ברירת מחדל") } }
+                title = if (isDefault) "בדיקת קישורים פעילה" else "בדיקת קישורים כבויה",
+                body = if (isDefault) "כל קישור מאפליקציה אחרת נבדק ואז נפתח בדפדפן שבחרת." else "אנדרואיד יציג את LinkGuard ברשימת הדפדפנים. זה רק כדי שקישורים יעברו דרכו לבדיקה, הגלישה עצמה נשארת בדפדפן שלך.",
+            ) { if (!isDefault) Button(onClick = { requestDefaultBrowser() }) { Text("הפעל בדיקת קישורים") } }
 
             // 2. Forward-to browser
             val target = remember(t) { app.settings.targetBrowser }

@@ -28,7 +28,7 @@ fun BrowserPickerDialog(onPick: (String) -> Unit, onDismiss: () -> Unit) {
     val browsers = remember { BrowserForwarder.installedBrowsers(ctx) }
     AlertDialog(
         onDismissRequest = onDismiss,
-        title = { Text("לאיזה דפדפן להעביר קישורים בטוחים?") },
+        title = { Text("באיזה דפדפן אתה גולש? קישורים בטוחים ייפתחו בו") },
         text = {
             if (browsers.isEmpty()) {
                 Text("לא נמצא דפדפן מותקן. התקן דפדפן (למשל Chrome או Firefox) ונסה שוב.")
