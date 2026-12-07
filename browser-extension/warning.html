@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en" dir="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <link rel="stylesheet" href="style.css">
+  <title>LinkGuard</title>
+</head>
+<body>
+  <main class="warning">
+    <svg class="shield-icon" viewBox="0 0 108 108" aria-hidden="true">
+      <path class="shield-fill" d="M54 8 L90 21 L90 51 C90 74 75 92 54 100 C33 92 18 74 18 51 L18 21 Z"/>
+      <path fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" d="M54 31 L54 57"/>
+      <circle cx="54" cy="74" r="5.5" fill="#ffffff"/>
+    </svg>
+    <h1 id="title"></h1>
+    <p id="url" dir="ltr"></p>
+    <ul id="reasons"></ul>
+    <button id="back" data-i18n="goBack"></button>
+    <button id="continue" class="secondary" data-i18n="continue"></button>
+  </main>
+  <script type="module" src="src/ui/warning.js"></script>
+  <script type="module" src="src/ui/i18n.js"></script>
+</body>
+</html>

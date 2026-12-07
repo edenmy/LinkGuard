@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en" dir="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <link rel="stylesheet" href="style.css">
+  <title>LinkGuard</title>
+</head>
+<body class="popup">
+  <header><img src="icons/32.png" alt=""><h1>LinkGuard</h1></header>
+  <label class="switch"><input id="enabled" type="checkbox"><span id="toggleLabel"></span></label>
+  <section>
+    <h2 data-i18n="today"></h2>
+    <p data-i18n="checked"></p>
+    <strong id="count">0</strong> · <span data-i18n="dangerous"></span> <b id="danger">0</b> · <span data-i18n="suspicious"></span> <b id="suspicious">0</b>
+  </section>
+  <section>
+    <h2 data-i18n="lists"></h2>
+    <ul id="feeds"></ul>
+  </section>
+  <button id="refresh" data-i18n="update"></button>
+  <button id="options" class="secondary" data-i18n="options"></button>
+  <script type="module" src="src/ui/popup.js"></script>
+  <script type="module" src="src/ui/i18n.js"></script>
+</body>
+</html>

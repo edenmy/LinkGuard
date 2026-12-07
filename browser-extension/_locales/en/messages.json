@@ -1,0 +1,119 @@
+{
+  "protection": {
+    "message": "Protection enabled"
+  },
+  "today": {
+    "message": "Today"
+  },
+  "checked": {
+    "message": "Links checked"
+  },
+  "dangerous": {
+    "message": "Dangerous"
+  },
+  "suspicious": {
+    "message": "Suspicious"
+  },
+  "lists": {
+    "message": "Threat lists"
+  },
+  "update": {
+    "message": "Update lists now"
+  },
+  "options": {
+    "message": "Options"
+  },
+  "urlhausKey": {
+    "message": "URLhaus Auth-Key (optional)"
+  },
+  "expandShorteners": {
+    "message": "Expand short links (off by default)"
+  },
+  "save": {
+    "message": "Save settings"
+  },
+  "saved": {
+    "message": "Saved"
+  },
+  "goBack": {
+    "message": "Go back"
+  },
+  "continue": {
+    "message": "Continue anyway"
+  },
+  "dangerTitle": {
+    "message": "Dangerous link blocked"
+  },
+  "suspiciousTitle": {
+    "message": "This link looks suspicious"
+  },
+  "reason_USERINFO_IN_URL": {
+    "message": "The address uses an @ sign to disguise the real site."
+  },
+  "reason_PUBLIC_IP_HOST": {
+    "message": "This link uses a public IP address instead of a site name."
+  },
+  "reason_MIXED_SCRIPTS": {
+    "message": "The site name mixes writing systems."
+  },
+  "reason_NON_LATIN_LOOKALIKE": {
+    "message": "The site name uses letters that resemble Latin letters."
+  },
+  "reason_PUNYCODE": {
+    "message": "The site name contains encoded international characters."
+  },
+  "reason_BRAND_IMPERSONATION": {
+    "message": "A known brand appears on an unrelated site."
+  },
+  "reason_DANGEROUS_DOWNLOAD_APK": {
+    "message": "This link downloads an Android APK installer."
+  },
+  "reason_DANGEROUS_DOWNLOAD": {
+    "message": "This link downloads an executable file."
+  },
+  "reason_DEEP_SUBDOMAINS": {
+    "message": "This address has many subdomains."
+  },
+  "reason_NON_STANDARD_PORT": {
+    "message": "This link uses a non-standard port."
+  },
+  "reason_LONG_HOST": {
+    "message": "This site name is unusually long."
+  },
+  "reason_ABUSED_TLD": {
+    "message": "This domain ending is often abused."
+  },
+  "reason_PHISHING_KEYWORDS": {
+    "message": "The site name contains login or verification terms."
+  },
+  "reason_URL_SHORTENER": {
+    "message": "This short link hides its destination."
+  },
+  "extensionDescription": {
+    "message": "Check links before opening them"
+  },
+  "expandPrivacy": {
+    "message": "When enabled, LinkGuard sends the short URL to that shortening service to request its redirect target."
+  },
+  "matchedList": {
+    "message": "Matched list"
+  },
+  "list_phishing_database": {
+    "message": "Phishing.Database"
+  },
+  "list_openphish": {
+    "message": "OpenPhish"
+  },
+  "list_urlhaus": {
+    "message": "URLhaus"
+  },
+  "feedNotDownloaded": {
+    "message": "not downloaded yet"
+  },
+  "feedFailed": {
+    "message": "failed"
+  },
+  "feedNeedsKey": {
+    "message": "needs key"
+  }
+}

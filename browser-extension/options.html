@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en" dir="auto">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="style.css">
+  <title>LinkGuard</title>
+</head>
+<body>
+  <main>
+    <header><img src="icons/48.png" alt=""><h1>LinkGuard</h1></header>
+    <label for="key" data-i18n="urlhausKey"></label>
+    <input id="key" type="password" autocomplete="off">
+    <label class="row"><input id="expand" type="checkbox"><span data-i18n="expandShorteners"></span></label>
+    <p data-i18n="expandPrivacy"></p>
+    <button id="save" data-i18n="save"></button>
+    <span id="status" role="status"></span>
+  </main>
+  <script type="module" src="src/ui/options.js"></script>
+  <script type="module" src="src/ui/i18n.js"></script>
+</body>
+</html>

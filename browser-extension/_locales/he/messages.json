@@ -1,0 +1,119 @@
+{
+  "protection": {
+    "message": "הגנה פעילה"
+  },
+  "today": {
+    "message": "היום"
+  },
+  "checked": {
+    "message": "קישורים שנבדקו"
+  },
+  "dangerous": {
+    "message": "מסוכנים"
+  },
+  "suspicious": {
+    "message": "חשודים"
+  },
+  "lists": {
+    "message": "רשימות איומים"
+  },
+  "update": {
+    "message": "עדכון רשימות עכשיו"
+  },
+  "options": {
+    "message": "הגדרות"
+  },
+  "urlhausKey": {
+    "message": "מפתח אימות URLhaus (רשות)"
+  },
+  "expandShorteners": {
+    "message": "הרחבת קישורים מקוצרים (כבוי כברירת מחדל)"
+  },
+  "save": {
+    "message": "שמירת הגדרות"
+  },
+  "saved": {
+    "message": "נשמר"
+  },
+  "goBack": {
+    "message": "חזרה"
+  },
+  "continue": {
+    "message": "המשך בכל זאת"
+  },
+  "dangerTitle": {
+    "message": "הקישור המסוכן נחסם"
+  },
+  "suspiciousTitle": {
+    "message": "הקישור הזה נראה חשוד"
+  },
+  "reason_USERINFO_IN_URL": {
+    "message": "כתובת זו משתמשת בסימן @ כדי להסוות את האתר האמיתי."
+  },
+  "reason_PUBLIC_IP_HOST": {
+    "message": "הקישור מוביל לכתובת IP ציבורית במקום לשם אתר."
+  },
+  "reason_MIXED_SCRIPTS": {
+    "message": "שם האתר מערבב אותיות משפות שונות."
+  },
+  "reason_NON_LATIN_LOOKALIKE": {
+    "message": "שם האתר משתמש באותיות הדומות לאותיות לטיניות."
+  },
+  "reason_PUNYCODE": {
+    "message": "שם האתר מכיל תווים בינלאומיים מקודדים."
+  },
+  "reason_BRAND_IMPERSONATION": {
+    "message": "שם מותג מוכר מופיע באתר שאינו שייך לו."
+  },
+  "reason_DANGEROUS_DOWNLOAD_APK": {
+    "message": "הקישור מוריד קובץ התקנה APK לאנדרואיד."
+  },
+  "reason_DANGEROUS_DOWNLOAD": {
+    "message": "הקישור מוריד קובץ הרצה."
+  },
+  "reason_DEEP_SUBDOMAINS": {
+    "message": "בכתובת יש תתי־דומיינים רבים."
+  },
+  "reason_NON_STANDARD_PORT": {
+    "message": "הקישור משתמש בפורט לא רגיל."
+  },
+  "reason_LONG_HOST": {
+    "message": "שם האתר ארוך במיוחד."
+  },
+  "reason_ABUSED_TLD": {
+    "message": "סיומת הדומיין מנוצלת לעיתים קרובות לרעה."
+  },
+  "reason_PHISHING_KEYWORDS": {
+    "message": "שם האתר מכיל מונחי כניסה או אימות."
+  },
+  "reason_URL_SHORTENER": {
+    "message": "הקישור המקוצר מסתיר את היעד."
+  },
+  "extensionDescription": {
+    "message": "בדיקת קישורים לפני פתיחה"
+  },
+  "expandPrivacy": {
+    "message": "כאשר האפשרות פעילה, LinkGuard שולחת את הקישור המקוצר לשירות הקיצור כדי לבקש את כתובת היעד."
+  },
+  "matchedList": {
+    "message": "רשימה תואמת"
+  },
+  "list_phishing_database": {
+    "message": "Phishing.Database"
+  },
+  "list_openphish": {
+    "message": "OpenPhish"
+  },
+  "list_urlhaus": {
+    "message": "URLhaus"
+  },
+  "feedNotDownloaded": {
+    "message": "טרם הורד"
+  },
+  "feedFailed": {
+    "message": "נכשל"
+  },
+  "feedNeedsKey": {
+    "message": "נדרש מפתח"
+  }
+}

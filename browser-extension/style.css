@@ -1,0 +1,97 @@
+:root {
+font:15px/1.5 system-ui,-apple-system,sans-serif;
+color:#15243b;
+background:#f5f8fc}
+* {
+box-sizing:border-box}
+body {
+margin:0;
+padding:20px;
+min-width:340px}
+main {
+max-width:620px;
+margin:30px auto;
+background:white;
+padding:28px;
+border-radius:18px;
+box-shadow:0 8px 32px #17345b18}
+header {
+display:flex;
+align-items:center;
+gap:12px;
+color:#143e73}
+header img {
+width:36px;
+height:36px}
+h1 {
+font-size:22px;
+margin:0}
+h2 {
+font-size:16px;
+margin:14px 0 4px}
+p {
+margin:6px 0}
+ul {
+padding-inline-start:22px}
+button {
+display:block;
+width:100%;
+border:0;
+border-radius:10px;
+padding:11px 14px;
+margin-top:10px;
+background:#1769aa;
+color:#fff;
+font:600 15px system-ui;
+cursor:pointer}
+.secondary {
+background:#e8eef5;
+color:#233b55}
+.popup {
+width:360px;
+padding:16px}
+.popup header {
+margin-bottom:12px}
+.popup section {
+border-top:1px solid #e7edf4;
+margin-top:12px;
+padding-top:7px}
+.switch,.row {
+display:flex;
+align-items:center;
+gap:10px;
+margin:14px 0}
+input[type=checkbox] {
+width:18px;
+height:18px;
+accent-color:#1769aa}
+input[type=password] {
+width:100%;
+padding:10px;
+margin:8px 0 16px;
+border:1px solid #cbd6e2;
+border-radius:8px}
+.warning {
+text-align:center;
+border-top:6px solid #d98919}
+.warning img,.warning .shield-icon {
+width:72px;
+height:72px}
+.warning .shield-fill {
+fill:#d98919}
+.warning.danger {
+border-color:#c63737}
+.warning.danger .shield-fill {
+fill:#c63737}
+.warning.suspicious {
+border-color:#d98919}
+.warning.suspicious .shield-fill {
+fill:#d98919}
+.warning #url {
+background:#f1f4f7;
+padding:12px;
+overflow-wrap:anywhere;
+text-align:left;
+font:13px ui-monospace,monospace}
+.warning ul {
+text-align:start}

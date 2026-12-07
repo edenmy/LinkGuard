@@ -112,3 +112,7 @@ Download `phishing_database.txt` (URL in `core/Feeds.kt`) into a folder, then:
 ## License
 
 [MIT](LICENSE) for the code. Threat-feed data is under its providers' terms (see above).
+
+## Browser extension
+
+A Chrome/Edge/Brave/Arc extension for checking links opened inside the browser is available in [browser-extension/](browser-extension/README.md). It uses the same on-device checks and bundles a Phishing.Database-only seed.
